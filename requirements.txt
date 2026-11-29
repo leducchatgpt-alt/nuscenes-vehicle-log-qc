@@ -1,0 +1,4 @@
+pandas
+numpy
+matplotlib
+nuscenes-devkit  # optional, only for the official CAN blacklist
